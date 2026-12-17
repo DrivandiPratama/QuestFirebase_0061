@@ -107,3 +107,10 @@ fun HomeBody(
         }
     }
 }
+
+@Composable
+fun LoadingScreen(modifier: Modifier = Modifier) {
+    CircularProgressIndicator(
+        modifier = modifier.size(50.dp)
+    )
+}
